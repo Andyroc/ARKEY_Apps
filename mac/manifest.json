@@ -1,0 +1,39 @@
+{
+  "generated": "2026-09-24T23:24:33Z",
+  "programs": [
+    {
+      "id": "midiosc",
+      "name": "MIDI to OSC for MA3",
+      "version": "1.0.0",
+      "file": "midiosc-1.0.0.arp",
+      "size": 31229182,
+      "container_sha256": "d59f44c39860b6a4b148949ca1cae546d779a6e5b904d52c4343dc399168f250",
+      "kind": "exe",
+      "os": "mac",
+      "feature_bit": 1,
+      "min_tier": 1,
+      "needs_dongle": false,
+      "sealed": false,
+      "description": "MIDI to OSC for MA3 — работает без ключа (macOS arm64)",
+      "icon": "icon-midiosc.png",
+      "color": "#5A8DEE"
+    },
+    {
+      "id": "abletonlink",
+      "name": "Ableton Link to Ma2/Ma3",
+      "version": "1.0.2",
+      "file": "abletonlink-1.0.2.arp",
+      "size": 34222449,
+      "container_sha256": "cd0199930bb79c8f77a5647d4d5dda3521548b24e9fe272b8518ff5ac6f807c1",
+      "kind": "exe",
+      "os": "mac",
+      "feature_bit": 1,
+      "min_tier": 1,
+      "needs_dongle": true,
+      "sealed": true,
+      "description": "Ableton Link to Ma2/Ma3 — единый оверлей + брокер (macOS arm64)",
+      "icon": "icon-abletonlink.png",
+      "color": "#F0743A"
+    }
+  ]
+}
