@@ -1,5 +1,5 @@
 {
-  "generated": "2026-09-25T00:15:42Z",
+  "generated": "2026-09-25T00:25:15Z",
   "programs": [
     {
       "id": "artnet",
@@ -24,7 +24,7 @@
       "version": "1.0.0",
       "file": "arnet_bridge-1.0.0.arp",
       "size": 12150862,
-      "container_sha256": "b23673087ea48383556efabd283097bff8f3ea60774d353f1d76af6bc0d69593",
+      "container_sha256": "05b18fbb16aaed38cad45706134ec2899a2de900b1e2e89f1d79d75a4e48700d",
       "kind": "exe",
       "os": "mac",
       "feature_bit": 1,
@@ -41,7 +41,7 @@
       "version": "1.0.2",
       "file": "abletonlink-1.0.2.arp",
       "size": 34222449,
-      "container_sha256": "077ac47174c481d24a57fe19b3d1633c2849ad512561fb2e7ac263250adb542a",
+      "container_sha256": "6fc1479534b15c1877c26ecb3e551941d3b6a9f784ef4798cf6871e02f2eab81",
       "kind": "exe",
       "os": "mac",
       "feature_bit": 1,
@@ -58,7 +58,7 @@
       "version": "1.0.3",
       "file": "ma3node-1.0.3.arp",
       "size": 20599455,
-      "container_sha256": "0d394a6f379f18cf322f95257ee905431a62e78e197f7904f82ed805c7333a41",
+      "container_sha256": "63af8a0bfa844187653f5fe9d222fece10dae36e32652507aec41e5a540ca4fe",
       "kind": "exe",
       "os": "mac",
       "feature_bit": 1,
@@ -68,6 +68,23 @@
       "description": "Ma3 Node Emulator — эмулятор ноды grandMA3 (macOS)",
       "icon": "icon-ma3node.png",
       "color": "#E0524D"
+    },
+    {
+      "id": "ma2scram",
+      "name": "Ma2 to Artnet/sACN",
+      "version": "1.0.7",
+      "file": "ma2scram-1.0.7.arp",
+      "size": 28659270,
+      "container_sha256": "371007b8036cb6808c83917279497f3dd52081312be99698228aae2aa3098522",
+      "kind": "exe",
+      "os": "mac",
+      "feature_bit": 1,
+      "min_tier": 1,
+      "needs_dongle": false,
+      "sealed": false,
+      "description": "Ma2 to Artnet/sACN — MA-Net2 → Art-Net/sACN, без ключа (macOS, S-box встроен)",
+      "icon": "icon-ma2scram.png",
+      "color": "#5FB85C"
     },
     {
       "id": "midiosc",
